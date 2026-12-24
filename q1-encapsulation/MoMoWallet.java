@@ -1,4 +1,4 @@
-// Name: [FULL NAME] | Student ID: [STUDENT ID] | Question 1
+// Name: Mershack Ababio Eyiram | Student ID: 22451353 | Question 1
 import java.time.LocalDate;
 import java.util.Locale;
 

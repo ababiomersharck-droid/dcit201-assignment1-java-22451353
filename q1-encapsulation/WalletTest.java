@@ -1,4 +1,4 @@
-// Name: [FULL NAME] | Student ID: [STUDENT ID] | Question 1
+// Name: Mershack Ababio Eyiram | Student ID: 22451353 | Question 1
 public class WalletTest {
     public static void main(String[] args) {
         MoMoWallet ama = new MoMoWallet("Ama Mensah", "0241234567", "1234");

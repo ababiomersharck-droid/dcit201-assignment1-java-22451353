@@ -1,4 +1,4 @@
-// Name: [FULL NAME] | Student ID: [STUDENT ID] | Question 3
+// Name: Mershack Ababio Eyiram | Student ID: 22451353 | Question 3
 import java.util.Locale;
 
 public class Payroll {

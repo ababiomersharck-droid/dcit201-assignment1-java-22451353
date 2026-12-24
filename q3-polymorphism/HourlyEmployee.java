@@ -1,4 +1,4 @@
-// Name: [FULL NAME] | Student ID: [STUDENT ID] | Question 3
+// Name: Mershack Ababio Eyiram | Student ID: 22451353 | Question 3
 public class HourlyEmployee extends Employee {
     private final double hourlyRate;
     private final double hoursWorked;

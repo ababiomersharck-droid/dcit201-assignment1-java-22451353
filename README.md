@@ -3,9 +3,9 @@
 Object-oriented programming principles in Java  
 University of Ghana · Department of Computer Science
 
-**Name** [FULL NAME]  
-**Student ID** [STUDENT ID]  
-**Public repository** [REPOSITORY URL]
+**Name** Mershack Ababio Eyiram
+**Student ID** 22451353
+**Public repository** https://github.com/ababiomersharck-droid/dcit201-assignment1-java-22451353
 
 ## Running the programs
 

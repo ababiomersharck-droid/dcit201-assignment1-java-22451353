@@ -183,6 +183,4 @@ AbstractProbe.java:4: error: Notification is abstract; cannot be instantiated
 An abstract class cannot be instantiated directly. Create an SmsNotification, EmailNotification or PushNotification instead. A Notification variable can still refer to any of those objects.
 
 ## AI use
-
-I used an AI assistant to help write the Java code, run the tests, capture compiler errors and draft these explanations. I am responsible for reviewing the code and understanding how it works.
-
+I used AI assistance to develop and test the Java programs and to better understand how the four object-oriented programming principles are applied in each question.

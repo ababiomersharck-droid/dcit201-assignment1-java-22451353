@@ -70,7 +70,9 @@ Open the project in your editor. Replace every occurrence of [FULL NAME] and [ST
 
 1. Sign in to GitHub. Create a new repository named dcit201-assignment1-java- followed by your student ID. Choose Public. Leave the option to initialize with a README unchecked because this project already has one.
 2. Open PowerShell in the complete local repository folder. Run git status and git log --oneline to confirm the files and commits are present. If you only extracted the submission ZIP, use section 5 to recover the commit history first.
-3. After updating your details, run the commands below. Replace the example URL with the URL of your newly created repository.
+3. Before publishing, review the commit author details with git log --format="%h %an <%ae>". GitHub may display the author email from these commits publicly. If you need to change it, use your GitHub-provided no-reply address and update the existing commits before pushing. See GitHub documentation on changing author information for the steps.
+
+After updating your details, run the commands below. Replace the example URL with the URL of your newly created repository.
 
 ```powershell
 git add .
@@ -103,4 +105,5 @@ GitHub's instructions for importing local code and downloading a ZIP are availab
 https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github
 and
 https://docs.github.com/en/repositories/working-with-files/using-files/downloading-files-from-github
+
 
